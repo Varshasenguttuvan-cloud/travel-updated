@@ -15,7 +15,7 @@ function Navbar() {
           <a onClick={() => navigate("/")}>Home</a>
           <a onClick={() => navigate("/destination")}>Destination</a>
           <a onClick={() => navigate("/hotel")}>Hotel</a> {/* ✅ navigate to /hotel */}
-          <a>Restaurant</a>
+          <a onClick={() => navigate("/restaurant")}>Restaurant</a> {/* ← FIXED */}
           <a>Transport</a>
           <a>Contact</a>
         </nav>
