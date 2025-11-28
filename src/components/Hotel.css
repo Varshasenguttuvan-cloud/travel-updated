@@ -1,0 +1,131 @@
+/*.hotels-container {
+  padding: 20px;
+  color: white;
+}
+
+.back-btn {
+  background: #ff9800;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.hotels-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.card {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.2s;
+  text-align: center;
+  margin: 10px;
+  width: 250px;
+}
+
+.card img {
+  width: 200%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+.state-heading {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+
+  width: 100%;
+  text-align: center !important;
+
+  background-color: #4a90e2;
+  color: white;
+  padding: 12px 0;
+  margin: 25px 0;
+  border-radius: 10px;
+
+  font-size: 24px;
+  font-weight: bold;
+}
+.state-heading {
+  display: block !important;
+}*/
+.hotels-container {
+  padding: 20px;
+  color: white;
+}
+
+
+
+.hotels-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* HOTEL CARDS IN ROW (SLEEPING LINE) */
+.hotel-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px 20px;
+  min-height: 100vh;
+  background: #f0f4f8; /* light, neutral background */
+  font-family: 'Inter', sans-serif;
+}
+
+.card {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.2s;
+  text-align: center;
+  margin: 10px;
+  width: 250px;
+}
+
+.card img {
+  width: 100%;   /* FIXED — should NEVER be 200% */
+  height: 200px;
+  object-fit: cover;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* FINAL FIXED CENTERED STATE HEADING */
+.state-heading {
+  display: block;
+  width: 100%;
+  text-align: center;
+
+  background-color: #4a90e2;
+  color: white;
+  padding: 12px 0;
+  margin: 25px 0;
+  border-radius: 10px;
+
+  font-size: 24px;
+  font-weight: bold;
+}
+.state-heading {
+  display: block;          /* remove flex */
+  width: 100%;
+  text-align: center;      /* center the text */
+  background-color: #4a90e2; /* blue background */
+  color: white;            /* white text */
+  padding: 12px 0;
+  margin: 25px 0;
+  border-radius: 10px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+
